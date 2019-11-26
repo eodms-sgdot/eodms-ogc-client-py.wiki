@@ -1,6 +1,6 @@
 Welcome to the eodms-ogc-client-py wiki!
 
-=== End-to-End Order Example (using Python) ===
+=== End-to-End Order Example  (using Python) ===
 
 The following steps use Python to search the EODMS_Catalog CSW and WCS services to order a Radarsat-1 image from the EODMS.
 
